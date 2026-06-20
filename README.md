@@ -1,0 +1,1 @@
+SpotlightOCR 离线翻译模型仓库 (argos/ctranslate2 NMT)。供 SpotlightOCR 按需下载语言包。
